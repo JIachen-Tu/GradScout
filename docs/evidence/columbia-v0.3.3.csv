@@ -1,0 +1,131 @@
+﻿step,action,detail,elapsed_s,since_previous_s,call_s
+0,start,Columbia · MS Computer Science / Fall 2027,0,0,
+1,search_call,Completed,0.609,0.609,0.609
+1,scope_excluded,https://www.engineering.columbia.edu/computer-science-natural-language-processing-ms-online — different delivery mode,0.609,0,
+1,search,overview: Columbia MS Computer Science graduate admissions application deadline GRE Fall 2027 site:columbia.edu | 4 new source(s),0.625,0.016,
+2,field_focus,overview,0.625,0,
+2,extract_call,Completed,0.734,0.109,0.109
+2,read,https://www.cs.columbia.edu/education/admissions8,0.75,0.016,
+2,scope_discovered,department: cs.columbia.edu,0.75,0,
+2,evidence_call,Completed,28.89,28.14,28.125
+2,model_response,finish=stop; content_chars=155; completion_tokens=3856; tool_calls=0,28.906,0.016,
+2,finding,degree_type: found — Master of Science (CS MS),28.906,0,
+3,field_focus,deadline,28.906,0,
+3,search_call,Completed,29.828,0.922,0.922
+3,search,deadline: Columbia MS Computer Science graduate admissions application deadline Fall 2027 site:cs.columbia.edu | 2 new source(s),29.843,0.015,
+4,field_focus,deadline,29.843,0,
+4,extract_call,Completed,29.968,0.125,0.125
+4,read,https://www.cs.columbia.edu/education/ms/admissions,29.968,0,
+4,evidence_timeout,Request exceeded wall-clock limit; result discarded.,60,30.032,30.016
+4,evidence_error,Wall-clock request timeout.,60,0,
+4,error,Wall-clock request timeout.,60,0,
+5,field_focus,gre,60,0,
+5,search_call,Completed,60.625,0.625,0.625
+5,search,gre: Columbia MS Computer Science graduate admissions GRE requirement Fall 2027 site:cs.columbia.edu | 4 new source(s),60.64,0.015,
+6,field_focus,gre,60.64,0,
+6,extract_call,Completed,60.75,0.11,0.11
+6,read,https://www.cs.columbia.edu/ms-bridge/ms-bridge-faq,60.75,0,
+6,evidence_call,Completed,68.484,7.734,7.719
+6,model_response,finish=tool_calls; content_chars=0; completion_tokens=734; tool_calls=1,68.484,0,
+6,finding,gre: found — Optional,68.484,0,
+7,field_focus,english,68.484,0,
+7,search_call,Completed,69.031,0.547,0.547
+7,policy_discovery,"apply.engineering.columbia.edu, engineering.columbia.edu",69.046,0.015,
+8,field_focus,english,69.046,0,
+8,search_call,Completed,70.89,1.844,1.828
+8,search,english: Columbia graduate school English proficiency TOEFL IELTS exemption international admissions site:apply.engineering.columbia.edu | 5 new source(s),70.906,0.016,
+9,field_focus,english,70.906,0,
+9,extract_call,Completed,71.031,0.125,0.125
+9,read,https://apply.engineering.columbia.edu/portal/info_sessions,71.031,0,
+9,scope_excluded,https://apply.engineering.columbia.edu/portal/info_sessions — target scope could not be established from page,71.046,0.015,
+10,field_focus,fee,71.046,0,
+10,search_call,Completed,71.89,0.844,0.844
+10,scope_excluded,https://apply.engineering.columbia.edu/apply — different discipline,71.906,0.016,
+10,search,fee: Columbia graduate school application fee domestic international applicants site:apply.engineering.columbia.edu | 4 new source(s),71.906,0,
+11,field_focus,fee,71.906,0,
+11,extract_call,Completed,72.015,0.109,0.109
+11,read,https://apply.engineering.columbia.edu/register/shp_fee_waiver,72.015,0,
+11,scope_discovered,graduate policy: apply.engineering.columbia.edu,72.015,0,
+11,evidence_call,Completed,92.734,20.719,20.719
+11,model_response,finish=tool_calls; content_chars=0; completion_tokens=5955; tool_calls=1,92.734,0,
+11,no_findings,https://apply.engineering.columbia.edu/register/shp_fee_waiver,92.734,0,
+12,field_focus,duration,92.734,0,
+12,search_call,Completed,93.328,0.594,0.594
+12,search,duration: Columbia MS Computer Science master program duration time to degree years FAQ site:cs.columbia.edu | 3 new source(s),93.343,0.015,
+13,field_focus,duration,93.343,0,
+13,extract_call,Completed,93.546,0.203,0.203
+13,read,https://www.cs.columbia.edu/education/ms,93.546,0,
+13,evidence_timeout,Request exceeded wall-clock limit; result discarded.,123.562,30.016,30
+13,evidence_error,Wall-clock request timeout.,123.562,0,
+13,error,Wall-clock request timeout.,123.562,0,
+14,field_focus,deadline,123.562,0,
+14,search_call,Completed,124.296,0.734,0.718
+14,scope_excluded,https://www.cs.columbia.edu/education/phd/admissions — different degree track,124.296,0,
+14,search,deadline: Columbia MS Computer Science graduate admissions application dates intake Fall 2027 site:columbia.edu | 1 new source(s),124.296,0,
+15,field_focus,deadline,124.296,0,
+15,extract_call,Completed,124.468,0.172,0.156
+15,read,https://www.cs.columbia.edu?p=1040,124.468,0,
+15,duplicate_page,https://www.cs.columbia.edu?p=1040,124.468,0,
+16,field_focus,english,124.468,0,
+16,search_call,Completed,125.453,0.985,0.985
+16,scope_excluded,https://www.gsas.columbia.edu/content/frequently-asked-questions — different academic school,125.468,0.015,
+16,scope_excluded,https://www.law.columbia.edu/admissions/graduate-admissions/exec-llm/frequently-asked-questions-faq — different academic school,125.468,0,
+16,search,english: Columbia graduate admissions English language minimum scores waiver site:columbia.edu | 5 new source(s),125.468,0,
+17,field_focus,english,125.484,0.016,
+17,extract_call,Completed,125.625,0.141,0.141
+17,read,https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs,125.625,0,
+17,scope_excluded,https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs — target scope could not be established from page,125.64,0.015,
+18,field_focus,fee,125.64,0,
+18,search_call,Completed,126.25,0.61,0.61
+18,scope_excluded,https://arts.columbia.edu/admissions/graduate — different academic school,126.25,0,
+18,scope_excluded,https://english.columbia.edu/sites/english.columbia.edu/files/content/forms%20and%20resources/PhD%20Guide%20to%20Admissions%202026%2010.15.pdf — different degree track,126.25,0,
+18,scope_excluded,https://english.columbia.edu/sites/default/files/content/forms/PhD%20Guide%20to%20Admissions%202022.pdf — different degree track,126.265,0.015,
+18,search,fee: Columbia graduate admissions application fee FAQ site:columbia.edu | 4 new source(s),126.265,0,
+19,field_focus,fee,126.265,0,
+19,extract_call,Completed,126.437,0.172,0.172
+19,read,https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions,126.437,0,
+19,scope_discovered,graduate policy: bulletin.columbia.edu,126.453,0.016,
+19,evidence_call,Completed,134.203,7.75,7.75
+19,model_response,finish=tool_calls; content_chars=0; completion_tokens=878; tool_calls=1,134.218,0.015,
+19,finding,fee: found — $85 nonrefundable application fee for all graduate degree and nondegree programs.,134.218,0,
+19,finding,"english: uncertain — English language test scores are required of all applicants who received their bachelor's degree in a country in which English is not the official and widely spoken language; TOEFL, IELTS, DET, or PTE scores satisfy the requirement and are valid for two years.",134.218,0,
+20,field_focus,duration,134.218,0,
+20,search_call,Completed,135.312,1.094,1.094
+20,search,duration: Columbia MS Computer Science master degree program typical completion semesters quarters site:columbia.edu | 2 new source(s),135.328,0.016,
+21,field_focus,duration,135.328,0,
+21,extract_call,Completed,135.437,0.109,0.109
+21,read,https://cvn.columbia.edu/content/computer-science-masters-degree-foundations-computer-science,135.437,0,
+21,scope_discovered,department: cvn.columbia.edu,135.453,0.016,
+21,evidence_timeout,Request exceeded wall-clock limit; result discarded.,165.453,30,30
+21,evidence_error,Wall-clock request timeout.,165.453,0,
+21,error,Wall-clock request timeout.,165.453,0,
+22,extract_call,Completed,165.609,0.156,0.141
+22,read,https://www.cs.columbia.edu/education/admissions,165.609,0,
+22,duplicate_page,https://www.cs.columbia.edu/education/admissions,165.609,0,
+23,extract_call,Completed,165.703,0.094,0.094
+23,read,https://www.cs.columbia.edu/education/ms/regfaq,165.703,0,
+23,evidence_call,Completed,170.484,4.781,4.766
+23,model_response,finish=tool_calls; content_chars=217; completion_tokens=652; tool_calls=1,170.484,0,
+23,finding,duration: found — 3 semesters,170.484,0,
+24,budget_extension,Up to 4 additional reads and 3 searches for unresolved fields; time and iteration caps unchanged.,170.484,0,
+24,field_focus,deadline,170.484,0,
+24,search_call,Completed,172.718,2.234,2.234
+24,search,deadline: Columbia MS Computer Science graduate application closing date admissions Fall 2027 site:columbia.edu | 0 new source(s),172.718,0,
+25,field_focus,deadline,172.718,0,
+25,extract_call,Completed,172.875,0.157,0.157
+25,read,https://www.cs.columbia.edu/education/undergraduate/prospectivefaq,172.875,0,
+25,evidence_timeout,Request exceeded wall-clock limit; result discarded.,202.89,30.015,30.015
+25,evidence_error,Wall-clock request timeout.,202.89,0,
+25,error,Wall-clock request timeout.,202.89,0,
+26,field_focus,english,202.89,0,
+26,search_call,Completed,203.343,0.453,0.453
+26,scope_excluded,https://apply.engineering.columbia.edu/portal/info_sessions?id=f16d72da-0243-4a3a-a9b3-949b3a615223 — different discipline,203.359,0.016,
+26,search,english: Columbia graduate school English proficiency minimum TOEFL IELTS scores site:apply.engineering.columbia.edu | 3 new source(s),203.359,0,
+27,field_focus,english,203.359,0,
+27,extract_call,Completed,203.484,0.125,0.125
+27,read,https://www.publichealth.columbia.edu/become-student/how-apply/process/application-components,203.484,0,
+27,scope_excluded,https://www.publichealth.columbia.edu/become-student/how-apply/process/application-components — target scope could not be established from page,203.484,0,
+28,extract_call,Completed,203.609,0.125,0.109
+28,read,https://www.cs.columbia.edu/education/ms/appfaq,203.609,0,
+28,scope_excluded,https://www.cs.columbia.edu/education/ms/appfaq — page heading identifies online delivery,203.609,0,
+28,stop,ITERATION_LIMIT: partial results retained,203.609,0,

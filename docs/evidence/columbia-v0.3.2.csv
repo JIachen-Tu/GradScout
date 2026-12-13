@@ -1,0 +1,127 @@
+﻿step,action,detail,elapsed_s,since_previous_s,call_s
+0,start,Columbia · MS Computer Science / Fall 2027,0,0,
+1,search_call,Completed,0.297,0.297,0.297
+1,search,overview: Columbia MS Computer Science graduate admissions application deadline GRE Fall 2027 site:columbia.edu | 4 new source(s),0.297,0,
+2,field_focus,overview,0.312,0.015,
+2,extract_call,Completed,0.578,0.266,0.266
+2,read,https://www.cs.columbia.edu/education/admissions8,0.578,0,
+2,scope_discovered,department: cs.columbia.edu,0.578,0,
+2,evidence_timeout,Request exceeded wall-clock limit; result discarded.,30.609,30.031,30.015
+2,evidence_error,Wall-clock request timeout.,30.609,0,
+2,error,Wall-clock request timeout.,30.609,0,
+3,field_focus,deadline,30.609,0,
+3,search_call,Completed,30.906,0.297,0.297
+3,scope_excluded,https://www.cs.columbia.edu/education/phd/admissions — different degree track,30.906,0,
+3,search,deadline: Columbia MS Computer Science graduate admissions application deadline Fall 2027 site:cs.columbia.edu | 3 new source(s),30.922,0.016,
+4,field_focus,deadline,30.922,0,
+4,extract_call,Completed,31.234,0.312,0.312
+4,read,https://www.cs.columbia.edu/education/undergraduate/prospectivefaq,31.234,0,
+4,evidence_timeout,Request exceeded wall-clock limit; result discarded.,61.266,30.032,30
+4,action_recovery,Repeated extraction failures; switching to JSON mode.,61.266,0,
+4,evidence_error,Wall-clock request timeout.,61.266,0,
+4,error,Wall-clock request timeout.,61.266,0,
+5,field_focus,gre,61.266,0,
+5,search_call,Completed,61.703,0.437,0.437
+5,search,gre: Columbia MS Computer Science graduate admissions GRE requirement Fall 2027 site:cs.columbia.edu | 3 new source(s),61.703,0,
+6,field_focus,gre,61.703,0,
+6,extract_call,Completed,62.516,0.813,0.813
+6,read,https://www.cs.columbia.edu/education/ms/oldrequirements,62.531,0.015,
+6,evidence_timeout,Request exceeded wall-clock limit; result discarded.,92.594,30.063,30
+6,evidence_error,Wall-clock request timeout.,92.594,0,
+6,error,Wall-clock request timeout.,92.594,0,
+7,field_focus,english,92.594,0,
+7,search_call,Completed,92.766,0.172,0.172
+7,policy_discovery,No central host discovered; keep university-wide search.,92.766,0,
+8,field_focus,english,92.766,0,
+8,search_call,Completed,93,0.234,0.234
+8,scope_excluded,https://academics.business.columbia.edu/admissions/ms/frequently-asked-questions — different discipline,93.016,0.016,
+8,search,english: Columbia graduate school English proficiency TOEFL IELTS exemption international admissions site:columbia.edu | 5 new source(s),93.031,0.015,
+9,field_focus,english,93.031,0,
+9,extract_call,Completed,93.297,0.266,0.266
+9,read,https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs,93.297,0,
+9,scope_excluded,https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs — target scope could not be established from page,93.297,0,
+10,field_focus,fee,93.297,0,
+10,search_call,Completed,93.422,0.125,0.125
+10,search,fee: Columbia graduate school application fee domestic international applicants site:columbia.edu | 4 new source(s),93.453,0.031,
+11,field_focus,fee,93.453,0,
+11,extract_call,Completed,93.656,0.203,0.203
+11,read,https://arts.columbia.edu/admissions/graduate,93.656,0,
+11,scope_excluded,https://arts.columbia.edu/admissions/graduate — target scope could not be established from page,93.672,0.016,
+12,field_focus,duration,93.672,0,
+12,search_call,Completed,93.875,0.203,0.203
+12,search,duration: Columbia MS Computer Science master program duration time to degree years FAQ site:cs.columbia.edu | 2 new source(s),93.891,0.016,
+13,field_focus,duration,93.891,0,
+13,extract_call,Completed,94.422,0.531,0.531
+13,read,https://www.cs.columbia.edu/education/ms,94.422,0,
+13,evidence_call,Completed,120.312,25.89,25.875
+13,action_recovery,JSON extraction succeeded,120.312,0,
+13,model_response,finish=stop; content_chars=209; completion_tokens=3488; tool_calls=0,120.312,0,
+13,finding,degree_type: found — Master of Science,120.312,0,
+14,field_focus,deadline,120.312,0,
+14,search_call,Completed,120.625,0.313,0.313
+14,search,deadline: Columbia MS Computer Science graduate admissions application dates intake Fall 2027 site:columbia.edu | 0 new source(s),120.641,0.016,
+15,field_focus,deadline,120.641,0,
+15,extract_call,Completed,121.047,0.406,0.406
+15,read,https://www.engineering.columbia.edu/computer-science-natural-language-processing-ms-online,121.047,0,
+15,scope_discovered,department: engineering.columbia.edu,121.047,0,
+15,evidence_call,Completed,136.359,15.312,15.312
+15,action_recovery,JSON extraction succeeded,136.359,0,
+15,model_response,finish=stop; content_chars=514; completion_tokens=1893; tool_calls=0,136.359,0,
+15,finding,deadline: found — 2027-02-15,136.359,0,
+15,finding,gre: found — Optional,136.359,0,
+15,finding,english: uncertain — TOEFL/IELTS may be required,136.359,0,
+16,field_focus,english,136.359,0,
+16,search_call,Completed,136.562,0.203,0.203
+16,search,english: Columbia graduate admissions English language minimum scores waiver site:columbia.edu | 3 new source(s),136.578,0.016,
+17,field_focus,english,136.594,0.016,
+17,extract_call,Completed,136.797,0.203,0.203
+17,read,https://www.law.columbia.edu/admissions/graduate-admissions/exec-llm/frequently-asked-questions-faq,136.797,0,
+17,scope_excluded,https://www.law.columbia.edu/admissions/graduate-admissions/exec-llm/frequently-asked-questions-faq — target scope could not be established from page,136.812,0.015,
+18,field_focus,fee,136.812,0,
+18,search_call,Completed,137,0.188,0.188
+18,scope_excluded,https://english.columbia.edu/sites/english.columbia.edu/files/content/forms%20and%20resources/PhD%20Guide%20to%20Admissions%202026%2010.15.pdf — different degree track,137,0,
+18,search,fee: Columbia graduate admissions application fee FAQ site:columbia.edu | 1 new source(s),137,0,
+19,field_focus,fee,137,0,
+19,extract_call,Completed,137.25,0.25,0.25
+19,read,https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions,137.25,0,
+19,scope_excluded,https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions — target scope could not be established from page,137.266,0.016,
+20,field_focus,duration,137.266,0,
+20,search_call,Completed,137.5,0.234,0.234
+20,search,duration: Columbia MS Computer Science master degree program typical completion semesters quarters site:columbia.edu | 3 new source(s),137.516,0.016,
+21,field_focus,duration,137.516,0,
+21,extract_call,Completed,137.781,0.265,0.265
+21,read,https://www.cs.columbia.edu/education/ms/regfaq,137.781,0,
+21,evidence_call,Completed,148.031,10.25,10.234
+21,action_recovery,JSON extraction succeeded,148.031,0,
+21,model_response,finish=stop; content_chars=328; completion_tokens=3080; tool_calls=0,148.031,0,
+21,finding,duration: found — 3 semesters,148.031,0,
+22,extract_call,Completed,148.359,0.328,0.328
+22,read,https://www.gsas.columbia.edu/content/frequently-asked-questions,148.359,0,
+22,scope_excluded,https://www.gsas.columbia.edu/content/frequently-asked-questions — target scope could not be established from page,148.359,0,
+23,extract_call,Completed,148.687,0.328,0.328
+23,read,https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-tuition-fees-payments/fees,148.687,0,
+23,scope_excluded,https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-tuition-fees-payments/fees — page heading identifies another program,148.703,0.016,
+24,budget_extension,Up to 4 additional reads and 3 searches for unresolved fields; time and iteration caps unchanged.,148.703,0,
+24,field_focus,english,148.703,0,
+24,search_call,Completed,149.953,1.25,1.25
+24,search,english: Columbia graduate school English proficiency minimum TOEFL IELTS scores site:gsas.columbia.edu | 4 new source(s),149.984,0.031,
+25,field_focus,english,149.984,0,
+25,extract_call,Completed,150.406,0.422,0.422
+25,read,https://www.gsas.columbia.edu/content/french-ma,150.406,0,
+25,scope_excluded,https://www.gsas.columbia.edu/content/french-ma — target scope could not be established from page,150.422,0.016,
+26,field_focus,fee,150.422,0,
+26,search_call,Completed,151.641,1.219,1.219
+26,scope_excluded,https://www.gsas.columbia.edu/sites/default/files/content/docs/%234%202025%20Entering%20PhD%20Intl%20Payroll%20Final.pdf — different degree track,151.641,0,
+26,scope_excluded,https://www.gsas.columbia.edu/sites/default/files/content/docs/%233%202025%20Entering%20PhD%20Intl%20Stipends%20Final.pdf — different degree track,151.656,0.015,
+26,search,fee: Columbia graduate school application fee international domestic graduate applicants site:gsas.columbia.edu | 5 new source(s),151.656,0,
+27,field_focus,fee,151.656,0,
+27,extract_call,Completed,152.516,0.86,0.86
+27,read,https://www.gsas.columbia.edu/content/admissions,152.516,0,
+27,scope_discovered,graduate policy: gsas.columbia.edu,152.516,0,
+27,evidence_timeout,Request exceeded wall-clock limit; result discarded.,182.531,30.015,30.015
+27,evidence_error,Wall-clock request timeout.,182.531,0,
+27,error,Wall-clock request timeout.,182.531,0,
+28,extract_call,Completed,182.844,0.313,0.313
+28,read,https://www.gsas.columbia.edu/content/religion-journalism-dual-mams-program,182.844,0,
+28,scope_excluded,https://www.gsas.columbia.edu/content/religion-journalism-dual-mams-program — target scope could not be established from page,182.859,0.015,
+28,stop,ITERATION_LIMIT: partial results retained,182.859,0,

@@ -82,10 +82,30 @@ def wrong_degree(program,txt):
     if re.search(r'\bphd\b|ph\.d\.|\bdoctoral\b|doctor of philosophy',t) and not re.search(r'\b(?:ms|msc|ma|meng|master|masters|mscs|msds|msai)\b|m\.s\.',t): return True
     return False
 
+def wrong_delivery(program, text):
+    online = r'\bonline\b|distance[- ]learning|fully[- ]remote'
+    return not re.search(online, program.program, re.I) and bool(re.search(online, text, re.I))
+
+
+def engineering_target(program):
+    return bool(target_subjects(program) & {'cs','ece','mech','civil','structural'})
+
+
+def school_policy(program, url, title):
+    sub, path = identity(program, url)
+    return engineering_target(program) and bool(re.search(r'\bengineering\b', sub+' '+path)) and bool(re.search(r'graduate[- /]admissions|graduate[- /]studies|application fee|english proficiency', path+' '+title.lower()))
+
+
+def wrong_school(program, url):
+    sub, path = identity(program, url)
+    return engineering_target(program) and bool(re.search(r'\b(?:gsas|law|arts|business)\b', sub) or re.search(r'graduate-school-of-arts-and-sciences', path))
+
 def classify(program,url,title):
     """Return department, central, candidate, or excluded and a diagnostic."""
     sub,path=identity(program,url); t=title.lower()
     pathwords=path.replace('/',' ')
+    if wrong_delivery(program,pathwords+' '+t): return 'excluded','different delivery mode'
+    if wrong_school(program,url): return 'excluded','different academic school'
     if wrong_degree(program,pathwords) or wrong_degree(program,t): return 'excluded','different degree track'
     if wrong_subject(program,sub) or wrong_subject(program,pathwords) or wrong_subject(program,t) or wrong_named_degree(program,t): return 'excluded','different discipline'
     years=re.findall(r'(?<!\d)((?:19|20)\d\d)(?!\d)',pathwords+' '+t)
@@ -93,6 +113,7 @@ def classify(program,url,title):
     historical=pathwords+' '+t
     if years and max(map(int,years))<int(program.term.split()[-1])-1 and re.search(r'admission|application|deadline|(?:ms|master|degree|program|graduat\w*)[- /]*(?:cs[- /]*)?requirements|catalog|curriculum|handbook',historical): return 'excluded','historical admission or program cycle'
     if re.search(r'(?:^|[/ ])(?:archive|archived|historical)(?:[/ -]|$)',pathwords) and years and max(map(int,years))<int(program.term.split()[-1])-1: return 'excluded','historical program archive'
+    if school_policy(program,url,title) and not target_match(program,pathwords+' '+t): return 'central','engineering school policy candidate'
     if target_match(program,sub) or target_match(program,pathwords): return 'department','target department in URL'
     if re.search(CENTRAL,sub) or re.search(r'graduate[- ](?:school|division|studies|admissions)|graduate catalog|application fee|english proficiency',pathwords+' '+t):
         if target_match(program,t): return 'candidate','target named on central page; check heading'
@@ -107,6 +128,8 @@ def page_scope(program,url,title,text):
     heading=' '.join(line.strip(' #*\t') for line in text.splitlines() if line.strip())[:1000]
     # Look at the first meaningful heading/paragraph separately; related-program links later must not invalidate a CS page.
     first=' '.join(line.strip(' #*\t') for line in text.splitlines() if line.strip())[:240]
+    if wrong_delivery(program,first): return 'excluded','page heading identifies online delivery'
+    if school_policy(program,url,title) and kind=='central' and re.search(POLICY,title+' '+text[:7500],re.I): return 'central','engineering school policy only'
     if wrong_subject(program,first) or wrong_degree(program,first) or wrong_named_degree(program,first): return 'excluded','page heading identifies another program'
     if kind=='department': return kind,reason
     if target_match(program,title) and target_match(program,heading): return 'department','target confirmed in heading and title'
@@ -122,6 +145,6 @@ def policy_host_hint(program,url,title):
     """Discovery hint for a scoped search, never evidence or permission to bypass page checks."""
     sub,path=identity(program,url)
     kind,_=classify(program,url,title)
-    if kind=='central' and sub and re.search(CENTRAL,sub) and not re.search(r'catalog|bulletin',sub,re.I):
+    if kind=='central' and sub and (re.search(CENTRAL,sub) or school_policy(program,url,title)) and not re.search(r'catalog|bulletin',sub,re.I):
         return host_for(url)
     return None

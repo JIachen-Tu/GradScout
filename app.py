@@ -27,7 +27,7 @@ def setting(name,default=''):
 
 with st.sidebar:
     st.title('GradScout')
-    st.caption('ADMISSIONS RESEARCH / v0.3.2')
+    st.caption('ADMISSIONS RESEARCH / v0.3.3')
     mode=st.radio('Research mode',['Live research','Offline demo'],help='Demo uses fictional data and scripted tools; no API keys required.')
     st.divider()
     if mode=='Live research':

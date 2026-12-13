@@ -1,4 +1,4 @@
-# GradScout v0.3.2 architecture
+# GradScout v0.3.3 architecture
 
 ## Scope
 

@@ -1,0 +1,143 @@
+﻿step,action,detail,elapsed_s,since_previous_s,call_s
+0,start,UCSD · MS Computer Science / Fall 2027,0,0,
+1,search_call,Completed,0.125,0.125,0.125
+1,scope_excluded,https://cse.ucsd.edu/graduate/bachelorsmasters-program — different degree track,0.125,0,
+1,scope_excluded,https://www.ece.ucsd.edu/graduate/graduate-admissions — different discipline,0.141,0.016,
+1,search,overview: UCSD MS Computer Science graduate admissions application deadline GRE Fall 2027 site:ucsd.edu | 5 new source(s),0.141,0,
+2,field_focus,overview,0.141,0,
+2,extract_call,Completed,0.281,0.14,0.14
+2,read,https://cse.ucsd.edu/graduate/admissions/application-checklist,0.281,0,
+2,scope_discovered,department: cse.ucsd.edu,0.281,0,
+2,evidence_timeout,Request exceeded wall-clock limit; result discarded.,30.313,30.032,30.016
+2,evidence_error,Wall-clock request timeout.,30.313,0,
+2,error,Wall-clock request timeout.,30.313,0,
+3,field_focus,deadline,30.313,0,
+3,search_call,Completed,30.406,0.093,0.093
+3,search,deadline: UCSD MS Computer Science graduate admissions application deadline Fall 2027 site:cse.ucsd.edu | 3 new source(s),30.422,0.016,
+4,field_focus,deadline,30.422,0,
+4,extract_call,Completed,30.609,0.187,0.187
+4,read,https://cse.ucsd.edu/graduate/graduate-admissions-faq,30.609,0,
+4,evidence_call,Completed,47.188,16.579,16.563
+4,model_response,finish=tool_calls; content_chars=0; completion_tokens=1560; tool_calls=1,47.188,0,
+4,candidate_rejected,deadline: quote not found,47.188,0,
+4,candidate_rejected,degree_type: quote not found,47.203,0.015,
+4,finding,gre: uncertain — Not required (applicants may still submit valid scores),47.203,0,
+5,field_focus,gre,47.203,0,
+5,search_call,Completed,47.297,0.094,0.094
+5,scope_excluded,https://cse.ucsd.edu/graduate/admissions/bachelorsmasters-program — different degree track,47.313,0.016,
+5,search,gre: UCSD MS Computer Science graduate admissions GRE requirement Fall 2027 site:cse.ucsd.edu | 3 new source(s),47.313,0,
+6,field_focus,gre,47.313,0,
+6,extract_call,Completed,47.484,0.171,0.171
+6,read,https://cse.ucsd.edu/graduate/admissions/cse-graduate-application-checklist,47.484,0,
+6,duplicate_page,https://cse.ucsd.edu/graduate/admissions/cse-graduate-application-checklist,47.5,0.016,
+7,field_focus,english,47.5,0,
+7,search_call,Completed,47.594,0.094,0.094
+7,policy_discovery,No central host discovered; keep university-wide search.,47.594,0,
+8,field_focus,english,47.594,0,
+8,search_call,Completed,47.688,0.094,0.094
+8,scope_excluded,https://rady.ucsd.edu/programs/phd/admissions/application-checklist.html — different degree track,47.688,0,
+8,scope_excluded,https://chem-web.ucsd.edu/graduate-program/doctoral-program/admissions/index.html — different degree track,47.688,0,
+8,scope_excluded,https://www-chem.ucsd.edu/graduate-program/doctoral-program/admissions/index.html — different degree track,47.688,0,
+8,scope_excluded,https://datascience.ucsd.edu/graduate/graduate-admissions — different discipline,47.703,0.015,
+8,search,english: UCSD graduate school English proficiency TOEFL IELTS exemption international admissions site:ucsd.edu | 5 new source(s),47.703,0,
+9,field_focus,english,47.703,0,
+9,extract_call,Completed,47.938,0.235,0.235
+9,read,https://matsci.ucsd.edu/admissions,47.938,0,
+9,scope_excluded,https://matsci.ucsd.edu/admissions — target scope could not be established from page,47.938,0,
+10,field_focus,fee,47.938,0,
+10,search_call,Completed,48.031,0.093,0.078
+10,scope_excluded,https://se.ucsd.edu/academics/graduate-program/2019-applications — different discipline,48.047,0.016,
+10,scope_excluded,https://www-physics.ucsd.edu/students/graduate/requirements — different discipline,48.047,0,
+10,search,fee: UCSD graduate school application fee domestic international applicants site:ucsd.edu | 3 new source(s),48.047,0,
+11,field_focus,fee,48.047,0,
+11,extract_call,Completed,48.141,0.094,0.094
+11,read,https://gps.ucsd.edu/admissions/faqs.html,48.141,0,
+11,scope_excluded,https://gps.ucsd.edu/admissions/faqs.html — target scope could not be established from page,48.141,0,
+12,field_focus,duration,48.156,0.015,
+12,search_call,Completed,48.234,0.078,0.078
+12,search,duration: UCSD MS Computer Science master program duration time to degree years FAQ site:cse.ucsd.edu | 3 new source(s),48.234,0,
+13,field_focus,duration,48.234,0,
+13,extract_call,Completed,48.406,0.172,0.172
+13,read,https://cse.ucsd.edu/graduate/cse-ms-program-new-student-faqs,48.406,0,
+13,evidence_call,Completed,73.563,25.157,25.125
+13,action_recovery,"Native extraction failed: No valid findings payload (expected record_findings, object or array). finish=tool_calls; content_chars=0; completion_tokens=6333; tool_calls=1; JSON extraction succeeded",73.563,0,
+13,model_response,finish=stop; content_chars=15; completion_tokens=470; tool_calls=0,73.563,0,
+13,no_findings,https://cse.ucsd.edu/graduate/cse-ms-program-new-student-faqs,73.563,0,
+14,field_focus,degree_type,73.563,0,
+14,search_call,Completed,73.672,0.109,0.109
+14,scope_excluded,https://cse.ucsd.edu/graduate/advising/new-student-info/2002-2008-ms-cs-requirements — historical admission or program cycle,73.672,0,
+14,search,degree_type: UCSD MS Computer Science graduate catalog master degree program requirements site:cse.ucsd.edu | 1 new source(s),73.688,0.016,
+15,field_focus,degree_type,73.688,0,
+15,extract_call,Completed,75.297,1.609,1.609
+15,read,https://cse.ucsd.edu/node/78,75.297,0,
+15,evidence_call,Completed,97.078,21.781,21.765
+15,model_response,finish=tool_calls; content_chars=0; completion_tokens=830; tool_calls=1,97.078,0,
+15,finding,"degree_type: found — MS in Computer Science and Engineering (Thesis Plan, Comprehensive Standard Plan, or Comprehensive Interdisciplinary Plan)",97.094,0.016,
+15,finding,duration: found — Minimum three quarters residency,97.094,0,
+16,field_focus,deadline,97.094,0,
+16,search_call,Completed,97.188,0.094,0.094
+16,scope_excluded,https://mds.ucsd.edu/admissions/index.html — different discipline,97.188,0,
+16,scope_excluded,https://connect.grad.ucsd.edu/apply — different discipline,97.203,0.015,
+16,search,deadline: UCSD MS Computer Science graduate admissions application dates intake Fall 2027 site:ucsd.edu | 2 new source(s),97.203,0,
+17,field_focus,deadline,97.203,0,
+17,extract_call,Completed,97.391,0.188,0.188
+17,read,https://cse.ucsd.edu/graduate,97.391,0,
+17,evidence_call,Completed,109.203,11.812,11.812
+17,model_response,finish=tool_calls; content_chars=0; completion_tokens=1113; tool_calls=1,109.203,0,
+17,no_findings,https://cse.ucsd.edu/graduate,109.203,0,
+18,field_focus,gre,109.203,0,
+18,search_call,Completed,109.328,0.125,0.125
+18,scope_excluded,https://www.ece.ucsd.edu/graduate/admission-faq/faq-test-scores — different discipline,109.328,0,
+18,scope_excluded,https://ece.ucsd.edu/node/163 — different discipline,109.328,0,
+18,search,gre: UCSD MS Computer Science graduate admissions FAQ GRE scores Fall 2027 site:ucsd.edu | 2 new source(s),109.328,0,
+19,field_focus,gre,109.328,0,
+19,extract_call,Completed,109.609,0.281,0.265
+19,read,https://cse.ucsd.edu/graduate/degree-programs/bsms-combined,109.609,0,
+19,evidence_call,Completed,112.625,3.016,3
+19,model_response,finish=stop; content_chars=20; completion_tokens=172; tool_calls=0,112.625,0,
+19,no_findings,https://cse.ucsd.edu/graduate/degree-programs/bsms-combined,112.625,0,
+20,field_focus,english,112.625,0,
+20,search_call,Completed,112.734,0.109,0.109
+20,scope_excluded,https://mae.ucsd.edu/grad/graduate-admissions — different discipline,112.75,0.016,
+20,search,english: UCSD graduate admissions English language minimum scores waiver site:ucsd.edu | 3 new source(s),112.75,0,
+21,field_focus,english,112.75,0,
+21,extract_call,Completed,112.938,0.188,0.188
+21,read,https://maeweb.ucsd.edu/grad/graduate-admissions,112.938,0,
+21,scope_excluded,https://maeweb.ucsd.edu/grad/graduate-admissions — page heading identifies another program,112.938,0,
+22,field_focus,fee,112.938,0,
+22,search_call,Completed,113.031,0.093,0.093
+22,scope_excluded,https://www-bioinfo.ucsd.edu/wp-log.php/admissions/grad/faq — different discipline,113.031,0,
+22,search,fee: UCSD graduate admissions application fee FAQ site:ucsd.edu | 3 new source(s),113.047,0.016,
+23,field_focus,fee,113.047,0,
+23,extract_call,Completed,113.281,0.234,0.234
+23,read,https://grad.ucsd.edu/admissions/requirements/application-fee-and-fee-waiver,113.281,0,
+23,scope_discovered,graduate policy: grad.ucsd.edu,113.281,0,
+23,evidence_call,Completed,118.703,5.422,5.422
+23,model_response,finish=tool_calls; content_chars=0; completion_tokens=703; tool_calls=1,118.703,0,
+23,finding,"fee: found — $135.00 for U.S. citizens, permanent residents, and undocumented applicants; $155.00 for international applicants",118.703,0,
+24,extract_call,Completed,118.891,0.188,0.172
+24,read,https://cse.ucsd.edu/index.php/graduate/admissions,118.891,0,
+24,evidence_call,Completed,128.938,10.047,10.047
+24,model_response,finish=tool_calls; content_chars=0; completion_tokens=1501; tool_calls=1,128.938,0,
+24,candidate_rejected,english: quote not found,128.953,0.015,
+24,finding,deadline: found — 2026-12-16,128.953,0,
+24,finding,gre: found — Not required (applicants may submit valid scores if they have already taken the test),128.953,0,
+25,budget_extension,Up to 4 additional reads and 3 searches for unresolved fields; time and iteration caps unchanged.,128.953,0,
+25,field_focus,english,128.953,0,
+25,search_call,Completed,130.453,1.5,1.5
+25,search,english: UCSD graduate school English proficiency minimum TOEFL IELTS scores site:grad.ucsd.edu | 5 new source(s),130.469,0.016,
+26,field_focus,english,130.469,0,
+26,extract_call,Completed,130.578,0.109,0.109
+26,read,https://grad.ucsd.edu/admissions/admission-faq/faq-test-scores.html,130.578,0,
+26,scope_excluded,https://grad.ucsd.edu/admissions/admission-faq/faq-test-scores.html — target scope could not be established from page,130.594,0.016,
+27,extract_call,Completed,130.766,0.172,0.172
+27,read,https://grad.ucsd.edu/admissions/requirements/international-students/english-proficiency.html,130.766,0,
+27,evidence_timeout,Request exceeded wall-clock limit; result discarded.,160.781,30.015,30.015
+27,evidence_error,Wall-clock request timeout.,160.781,0,
+27,error,Wall-clock request timeout.,160.781,0,
+28,extract_call,Completed,160.969,0.188,0.172
+28,read,https://grad.ucsd.edu/financial/employment/ases/international-tas.html,160.969,0,
+28,evidence_call,Completed,169.578,8.609,8.594
+28,model_response,finish=tool_calls; content_chars=0; completion_tokens=1570; tool_calls=1,169.578,0,
+28,no_findings,https://grad.ucsd.edu/financial/employment/ases/international-tas.html,169.578,0,
+28,stop,ITERATION_LIMIT: partial results retained,169.578,0,

@@ -24,3 +24,6 @@ AI-assisted targeted scope filters, field search restrictions, input deduplicati
 
 ## v0.3.2
 AI-assisted release polish based on the student's v0.3.1 live activity CSV: graduate-policy discovery, historical/duplicate source handling, supplemental budgets, configurable extraction timeout, software regression tests and documentation. The student should review the diff, retain this interaction, and run live checks. No independent admissions accuracy evaluation or external-user feedback is claimed.
+
+## v0.3.3
+AI-assisted source-scope changes, regression tests and documentation based on developer Columbia trace. Human review, live tests and user feedback confirmation remain pending. Synthetic tests are not evidence of external use.

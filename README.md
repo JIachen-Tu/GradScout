@@ -124,7 +124,7 @@ Deploy `app.py` on Streamlit Community Cloud or another trusted Python host. Def
 
 GradScout is publicly available as a web application.
 
-- **Live Demo:** https://gradscout.streamlit.app/
+- **Live Demo:** <https://gradscout.streamlit.app/>
 - **Launch Platform:** X (Twitter)
 - **Launch Date:** December 12, 2026
 - **Launch Post:** [View announcement on X](https://x.com/tu_jiachen/status/2132200536057258484?a=coGJCwuAqw5YQTnmPw4&s=46)
@@ -138,3 +138,9 @@ GradScout is distributed under the [MIT License](LICENSE).
 ## Feedback and contributions
 
 Issues and suggestions are welcome through the repository’s Issues tab once published. When reporting an incorrect finding, include the university, exact program, intake, source URL and expected correction. Remove API keys and personal information from logs before sharing. See [FEEDBACK.md](FEEDBACK.md) for the feedback log and [docs/AI_USAGE.md](docs/AI_USAGE.md) for development attribution.
+
+## v0.3.3 update
+
+Addresses source-scope issues observed in the developer's Columbia v0.3.2 run: online program sources and mismatched graduate schools. The original smoke-test results above are historical, not v0.3.3 results. School and delivery-mode matching are heuristic and can exclude valid interdisciplinary or mixed-mode pages. Live regression results and remaining limitations are documented in [FEEDBACK.md](FEEDBACK.md). See [CHANGELOG.md](CHANGELOG.md) for version history and [testing evidence](docs/evidence/) for exported developer traces.
+
+Live demo: https://gradscout.streamlit.app/

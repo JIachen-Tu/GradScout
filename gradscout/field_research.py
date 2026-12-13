@@ -6,7 +6,7 @@ from copy import copy
 import re
 import time
 import hashlib
-from .scope import classify, page_scope, scope_excluded, host_for, url_key, wrong_subject, wrong_degree, wrong_named_degree, POLICY_FIELDS, policy_host_hint
+from .scope import classify, page_scope, scope_excluded, host_for, url_key, wrong_subject, wrong_degree, wrong_named_degree, POLICY_FIELDS, policy_host_hint, wrong_delivery, engineering_target
 from .models import FIELDS, Report, Source, Finding, allowed_url, canonical
 from .providers import ProviderError, FATAL, safe_detail, Bounded, request_window
 from .prompts import EXTRACT
@@ -120,7 +120,8 @@ class FieldResearch:
         def discover_policy():
             nonlocal policy_discovery_done
             policy_discovery_done=True
-            query=f'{program.university} graduate school graduate admissions official website site:{program.domain}'
+            school='engineering' if engineering_target(program) else 'graduate school'
+            query=f'{program.university} {school} graduate admissions official website site:{program.domain}'
             queries.add(query); report.counters['searches']+=1
             hits=call('search',lambda:self.web.search(query,program.domain),20)
             for hit in hits[:5]:
@@ -216,7 +217,7 @@ class FieldResearch:
                 if not isinstance(item,dict): continue
                 f,v,q=(item.get(k) for k in ('field','value','evidence'))
                 if not isinstance(f,str) or f not in fields or not isinstance(v,str) or not isinstance(q,str) or not v.strip() or len(v)>500 or not 12<=len(q)<=1400: continue
-                if wrong_subject(program,q) or wrong_degree(program,q) or wrong_named_degree(program,q) or (f=='degree_type' and (wrong_subject(program,v) or wrong_named_degree(program,v))):
+                if wrong_delivery(program,q) or wrong_subject(program,q) or wrong_degree(program,q) or wrong_named_degree(program,q) or (f=='degree_type' and (wrong_subject(program,v) or wrong_named_degree(program,v))):
                     event('candidate_rejected',f+': quote identifies another program'); continue
                 if ' '.join(q.split()) not in ' '.join(text.split()): event('candidate_rejected',f+': quote not found'); continue
                 if any(x['field']==f for x in valid): continue
