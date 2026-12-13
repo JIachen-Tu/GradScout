@@ -1,6 +1,25 @@
-# GradScout — graduate admissions research agent
+# GradScout
+
+**An open-source, evidence-grounded research agent for US graduate school applicants.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)
+![Version](https://img.shields.io/badge/version-0.3.2-informational)
 
 GradScout searches official US university websites for graduate admissions information and builds a source-linked comparison. It is a small read-only research assistant, not an admissions authority. **v0.3.2** adds graduate-school discovery, historical-page and URL deduplication improvements, and bounded supplemental research while retaining the verifier-free architecture; extracted answers remain reviewable against their original sources.
+
+## Why GradScout?
+
+Graduate applicants often have to navigate several departmental and university pages to compare deadlines, test requirements, fees and degree options. GradScout automates that repetitive research while keeping source links and evidence visible so applicants can check the results themselves.
+
+### Features
+
+- Adaptive, field-driven research across up to three programs.
+- Official university source discovery, filtering and deduplication.
+- Source-linked findings with literal evidence quotes and uncertainty labels.
+- Streamlit interface, activity trace, CSV/JSON export and CLI.
+- Offline demo without credentials; live research with user-provided API keys.
+- Bounded research budgets and partial results when requests fail.
 
 ## Quick start
 
@@ -69,6 +88,25 @@ python -m gradscout --program "UCSD | MS Computer Science" --term "Fall 2027" --
 
 Use `--max-iterations`, `--max-seconds`, `--evidence-timeout`, or `--direct-html` as needed. v0.3.0 removes the old `--strategy` and `--verifier-model` options. Exported status names are now `found`, `uncertain`, `conflicting`, `not_found`.
 
+## Live smoke tests (December 12, 2026, US Eastern time)
+
+The following are individual developer-run tests of v0.3.2 using Fall 2027 MS Computer Science queries. They are not controlled benchmarks or independent accuracy evaluations.
+
+| University | Found fields | Runtime | Extraction timeouts | Stop reason |
+|---|---:|---:|---:|---|
+| UC San Diego | 6/6 | 96.78 s | 0 | Completed |
+| Columbia University | 4/6 | 182.86 s | 4 | Iteration limit |
+
+The Columbia run exposed a scope error: the deadline and GRE findings came from an online NLP master's page rather than the requested general MSCS program. Its English finding remained uncertain and the fee was not found. Relevant Columbia Engineering policy pages were also rejected, while later searches targeted GSAS. Consequently, the reported coverage must not be interpreted as accuracy.
+
+### Known limitations
+
+- Online, specialized and on-campus variants may not always be distinguished correctly.
+- Universities with multiple graduate schools may require more precise policy-source discovery; strict filters can reject applicable pages.
+- A duration finding may describe minimum rather than typical completion time.
+- Model latency, provider availability, page extraction and search ranking affect coverage and runtime. Results are not guaranteed to be complete or current.
+- The agent currently supports official US university `.edu` sources, not arbitrary international university domains.
+
 ## Development
 
 ```bash
@@ -82,4 +120,10 @@ Tests use simulated provider responses and fictional data. They are software reg
 
 Deploy `app.py` on Streamlit Community Cloud or another trusted Python host. Default visitor-provided keys are not written to disk by the app. Only enable server credentials on a trusted or access-controlled deployment with provider quotas. Do not commit `.env`, keys or Streamlit secrets. Queries and page excerpts are sent to the selected providers; do not input private applicant records. See `docs/RELEASE.md` for GitHub, deployment, launch and real-user feedback steps. No external user adoption or launch is claimed here.
 
-MIT license. See `LICENSE`.
+## License
+
+GradScout is distributed under the [MIT License](LICENSE).
+
+## Feedback and contributions
+
+Issues and suggestions are welcome through the repository’s Issues tab once published. When reporting an incorrect finding, include the university, exact program, intake, source URL and expected correction. Remove API keys and personal information from logs before sharing. See [FEEDBACK.md](FEEDBACK.md) for the feedback log and [docs/AI_USAGE.md](docs/AI_USAGE.md) for development attribution.
