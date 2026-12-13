@@ -120,6 +120,17 @@ Tests use simulated provider responses and fictional data. They are software reg
 
 Deploy `app.py` on Streamlit Community Cloud or another trusted Python host. Default visitor-provided keys are not written to disk by the app. Only enable server credentials on a trusted or access-controlled deployment with provider quotas. Do not commit `.env`, keys or Streamlit secrets. Queries and page excerpts are sent to the selected providers; do not input private applicant records. See `docs/RELEASE.md` for GitHub, deployment, launch and real-user feedback steps. No external user adoption or launch is claimed here.
 
+## Public Launch
+
+GradScout is publicly available as a web application.
+
+- **Live Demo:** https://gradscout.streamlit.app/
+- **Launch Platform:** X (Twitter)
+- **Launch Date:** December 12, 2026
+- **Launch Post:** [View announcement on X](https://x.com/tu_jiachen/status/2132200536057258484?a=coGJCwuAqw5YQTnmPw4&s=46)
+
+Feedback, bug reports, and suggestions are welcome through GitHub Issues.
+
 ## License
 
 GradScout is distributed under the [MIT License](LICENSE).
