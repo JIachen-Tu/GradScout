@@ -6,7 +6,9 @@
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![Version](https://img.shields.io/badge/version-0.3.2-informational)
 
-GradScout searches official US university websites for graduate admissions information and builds a source-linked comparison. It is a small read-only research assistant, not an admissions authority. **v0.3.2** adds graduate-school discovery, historical-page and URL deduplication improvements, and bounded supplemental research while retaining the verifier-free architecture; extracted answers remain reviewable against their original sources.
+GradScout searches official US university websites for graduate admissions information and builds a source-linked comparison. It is a read-only research assistant, not an admissions authority.
+
+The current version, v0.3.3, improves program-specific source filtering, including the distinction between online and on-campus programs and the selection of appropriate graduate school policies. Findings remain reviewable against their original sources.
 
 ## Why GradScout?
 
@@ -118,8 +120,7 @@ Tests use simulated provider responses and fictional data. They are software reg
 
 ## Deployment and privacy
 
-Deploy `app.py` on Streamlit Community Cloud or another trusted Python host. Default visitor-provided keys are not written to disk by the app. Only enable server credentials on a trusted or access-controlled deployment with provider quotas. Do not commit `.env`, keys or Streamlit secrets. Queries and page excerpts are sent to the selected providers; do not input private applicant records. See `docs/RELEASE.md` for GitHub, deployment, launch and real-user feedback steps. No external user adoption or launch is claimed here.
-
+Deploy `app.py` on Streamlit Community Cloud or another trusted Python host. Default visitor-provided keys are not written to disk by the app. Only enable server credentials on a trusted or access-controlled deployment with provider quotas. Do not commit `.env`, keys or Streamlit secrets. Queries and page excerpts are sent to the selected providers; do not input private applicant records. See `docs/RELEASE.md` for GitHub, deployment, launch and real-user feedback steps. 
 ## Public Launch
 
 GradScout is publicly available as a web application.
