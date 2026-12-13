@@ -3,11 +3,21 @@
 ## Feedback #001 — Program-specific source filtering
 
 ### User testing and feedback
+External reviewer: Yiyao
 
-- External reviewer: confirmation and permission to publish identity pending.
-- Actual user test date, version, program and evidence: pending.
-- User-approved feedback: pending.
-- User follow-up and release/commit link: pending.
+Version tested: v0.3.2
+
+Test date: [12/13]
+
+Program tested: [Columbia MSCS]
+
+### User feedback
+
+I think GradScout is pretty useful, especially when comparing graduate programs without having to go through multiple university websites manually. I also like that it provides links to the original sources so I can double-check the information.
+
+One issue I noticed when reviewing the Columbia MSCS results was that some of the admissions information came from the online program instead of the regular on-campus program. The agent also searched the Graduate School of Arts and Sciences for some requirements, even though the CS program belongs to Columbia Engineering.
+
+I think the agent should be more careful about which program and school the information actually applies to. Getting fewer results from the right sources would be more useful to me than getting a complete report with potentially incorrect information.
 
 The developer initially identified the issue during a v0.3.2 Columbia MSCS run. The proposed feedback topic is whether the agent should prioritize sources applicable to the exact program and academic school over filling every research field. This is a developer summary, not a quotation or a claim of completed external-user testing.
 
