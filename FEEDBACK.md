@@ -7,9 +7,9 @@ External reviewer: Yiyao
 
 Version tested: v0.3.2
 
-Test date: [12/13]
+Test date: 12/13
 
-Program tested: [Columbia MSCS]
+Program tested: Columbia MSCS
 
 ### User feedback
 
@@ -19,8 +19,8 @@ One issue I noticed when reviewing the Columbia MSCS results was that some of th
 
 I think the agent should be more careful about which program and school the information actually applies to. Getting fewer results from the right sources would be more useful to me than getting a complete report with potentially incorrect information.
 
-The developer initially identified the issue during a v0.3.2 Columbia MSCS run. The proposed feedback topic is whether the agent should prioritize sources applicable to the exact program and academic school over filling every research field. This is a developer summary, not a quotation or a claim of completed external-user testing.
 
+The developer initially identified the source-filtering issue during a v0.3.2 Columbia MSCS run. Yiyao subsequently reviewed the results and confirmed that program-specific and school-specific source selection was important to the user experience. His feedback informed the source-filtering improvements implemented in v0.3.3.
 ### Issue and response
 
 The v0.3.2 trace attributed deadline and GRE information from an online NLP master's page to the general MSCS query. It also discovered GSAS as a policy host and rejected relevant Engineering policy pages.
@@ -61,4 +61,4 @@ The first updated run completed all fields. The second rejected an English quote
 
 ### Outcome and remaining limitations
 
-The update blocked the specific online source and improved school-level policy retrieval in the Columbia retest. It did not eliminate program-identity errors or improve overall Columbia coverage. Mixed-mode pages, special tracks, policy FAQ recognition and model timeouts remain limitations. These individual runs are not controlled benchmarks. External-user confirmation and follow-up remain separate from developer validation.
+The update blocked the specific online source and improved school-level policy retrieval in the Columbia retest. It did not eliminate program-identity errors or improve overall Columbia coverage. Mixed-mode pages, special tracks, policy FAQ recognition and model timeouts remain limitations. These individual runs are not controlled benchmarks. The live regression tests were conducted by the developer to evaluate the changes implemented in response to the user feedback.
