@@ -1,0 +1,309 @@
+[
+  {
+    "program": {
+      "university": "Example University (fictional)",
+      "program": "MS Computer Science",
+      "term": "Fall 2027",
+      "domain": "example.edu"
+    },
+    "mode": "demo",
+    "findings": {
+      "deadline": [
+        {
+          "field": "deadline",
+          "value": "2027-01-15",
+          "status": "found",
+          "source_url": "https://example.edu/fictional/admissions",
+          "evidence": "Applications for Fall 2027 close on January 15, 2027.",
+          "retrieved_at": "2026-12-12T23:41:49+00:00",
+          "reason": "Official-domain page and literal quote passed basic checks; review source for applicability."
+        }
+      ],
+      "gre": [
+        {
+          "field": "gre",
+          "value": "Not required",
+          "status": "found",
+          "source_url": "https://example.edu/fictional/admissions",
+          "evidence": "GRE scores are not required for Fall 2027 MS Computer Science applicants.",
+          "retrieved_at": "2026-12-12T23:41:49+00:00",
+          "reason": "Official-domain page and literal quote passed basic checks; review source for applicability."
+        }
+      ],
+      "english": [
+        {
+          "field": "english",
+          "value": "Required unless exempt",
+          "status": "uncertain",
+          "source_url": "https://example.edu/fictional/admissions",
+          "evidence": "English proficiency is required for applicants who do not qualify for an exemption.",
+          "retrieved_at": "2026-12-12T23:41:49+00:00",
+          "reason": "No substantive English requirement or exemption in quote."
+        }
+      ],
+      "duration": [],
+      "fee": [
+        {
+          "field": "fee",
+          "value": "USD 80 for all applicants",
+          "status": "found",
+          "source_url": "https://example.edu/fictional/admissions",
+          "evidence": "The Fall 2027 application fee is USD 80 for all applicants.",
+          "retrieved_at": "2026-12-12T23:41:49+00:00",
+          "reason": "Official-domain page and literal quote passed basic checks; review source for applicability."
+        }
+      ],
+      "degree_type": [
+        {
+          "field": "degree_type",
+          "value": "Coursework-based master’s",
+          "status": "found",
+          "source_url": "https://example.edu/fictional/admissions",
+          "evidence": "The MS Computer Science is a coursework-based master’s degree for Fall 2027.",
+          "retrieved_at": "2026-12-12T23:41:49+00:00",
+          "reason": "Official-domain page and literal quote passed basic checks; review source for applicability."
+        }
+      ]
+    },
+    "events": [
+      {
+        "step": 0,
+        "action": "start",
+        "detail": "Example University (fictional) · MS Computer Science / Fall 2027",
+        "elapsed_s": 0.0,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 1,
+        "action": "search_call",
+        "detail": "Completed",
+        "elapsed_s": 0.0,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 1,
+        "action": "search",
+        "detail": "overview: Example University (fictional) MS Computer Science graduate admissions application deadline GRE Fall 2027 site:example.edu | 1 new source(s)",
+        "elapsed_s": 0.002,
+        "since_previous_s": 0.002
+      },
+      {
+        "step": 2,
+        "action": "field_focus",
+        "detail": "overview",
+        "elapsed_s": 0.003,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "extract_call",
+        "detail": "Completed",
+        "elapsed_s": 0.003,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "read",
+        "detail": "https://example.edu/fictional/admissions",
+        "elapsed_s": 0.003,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "evidence_call",
+        "detail": "Completed",
+        "elapsed_s": 0.004,
+        "since_previous_s": 0.001,
+        "call_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "finding",
+        "detail": "deadline: found — 2027-01-15",
+        "elapsed_s": 0.005,
+        "since_previous_s": 0.001
+      },
+      {
+        "step": 2,
+        "action": "finding",
+        "detail": "gre: found — Not required",
+        "elapsed_s": 0.005,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "finding",
+        "detail": "fee: found — USD 80 for all applicants",
+        "elapsed_s": 0.005,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "finding",
+        "detail": "degree_type: found — Coursework-based master’s",
+        "elapsed_s": 0.005,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 2,
+        "action": "finding",
+        "detail": "english: uncertain — Required unless exempt",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 3,
+        "action": "field_focus",
+        "detail": "english",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 3,
+        "action": "search_call",
+        "detail": "Completed",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 3,
+        "action": "search",
+        "detail": "english: Example University (fictional) graduate school English proficiency TOEFL IELTS exemption international admissions site:example.edu | 0 new source(s)",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 4,
+        "action": "field_focus",
+        "detail": "duration",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 4,
+        "action": "search_call",
+        "detail": "Completed",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 4,
+        "action": "search",
+        "detail": "duration: Example University (fictional) MS Computer Science master program duration time to degree years FAQ site:example.edu | 0 new source(s)",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 5,
+        "action": "field_focus",
+        "detail": "english",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 5,
+        "action": "search_call",
+        "detail": "Completed",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 5,
+        "action": "search",
+        "detail": "english: Example University (fictional) graduate admissions English language minimum scores waiver site:example.edu | 0 new source(s)",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 6,
+        "action": "field_focus",
+        "detail": "duration",
+        "elapsed_s": 0.006,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 6,
+        "action": "search_call",
+        "detail": "Completed",
+        "elapsed_s": 0.007,
+        "since_previous_s": 0.0,
+        "call_s": 0.0
+      },
+      {
+        "step": 6,
+        "action": "search",
+        "detail": "duration: Example University (fictional) MS Computer Science master degree program typical completion semesters quarters site:example.edu | 0 new source(s)",
+        "elapsed_s": 0.007,
+        "since_previous_s": 0.0
+      },
+      {
+        "step": 7,
+        "action": "stop",
+        "detail": "SOURCE_LIMIT: unresolved fields retained",
+        "elapsed_s": 0.007,
+        "since_previous_s": 0.0
+      }
+    ],
+    "source_urls": [
+      "https://example.edu/fictional/admissions"
+    ],
+    "discovered_sources": [
+      {
+        "id": "S1",
+        "url": "https://example.edu/fictional/admissions",
+        "title": "Fictional example admissions",
+        "snippet": "Synthetic demonstration source.",
+        "status": "read",
+        "targets": [
+          "overview",
+          "english",
+          "duration"
+        ],
+        "scope": "department",
+        "scope_reason": "target confirmed in page heading",
+        "method": "provider",
+        "evidence_status": "processed"
+      }
+    ],
+    "counters": {
+      "iterations": 7,
+      "searches": 5,
+      "reads": 1,
+      "extractions": 1
+    },
+    "stop_reason": "SOURCE_LIMIT: unresolved fields retained",
+    "elapsed": 0.007,
+    "generated_at": "2026-12-12T23:41:49+00:00",
+    "summary": {
+      "deadline": {
+        "value": "2027-01-15",
+        "status": "found"
+      },
+      "gre": {
+        "value": "Not required",
+        "status": "found"
+      },
+      "english": {
+        "value": "Required unless exempt",
+        "status": "uncertain"
+      },
+      "duration": {
+        "value": "Unknown",
+        "status": "not_found"
+      },
+      "fee": {
+        "value": "USD 80 for all applicants",
+        "status": "found"
+      },
+      "degree_type": {
+        "value": "Coursework-based master’s",
+        "status": "found"
+      }
+    }
+  }
+]
